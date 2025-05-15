@@ -1,0 +1,4 @@
+---
+**Proyecto:** RouteDispatcher
+**Autor:** Pablo Mederos, La Cueva Del Insecto
+**Derechos de propiedad intelectual:** &copy; 2025
