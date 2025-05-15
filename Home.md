@@ -18,8 +18,8 @@ RouteDispatcher facilitates communication between components without them needin
 
 The library targets multiple .NET frameworks (netstandard2.0, net6.0, net8.0, net9.0) ensuring broad compatibility across .NET applications.
 
-Key Components and Architecture
--------------------------------
+Key Components
+--------------
 
 RouteDispatcher is built around a few core interfaces that form its foundation. The following diagram illustrates these components and their relationships:
 
