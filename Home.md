@@ -16,7 +16,6 @@ RouteDispatcher facilitates communication between components without them needin
 3.  Long/polling pattern (via `IStreamRequest<TResponse>` and `IStreamInvocationHandler<TRequest, Empty>`)
 4.  Publish-subscribe pattern (via `IMessage` and `IMessageHandler<TMessage>`)
 
-The library targets multiple .NET frameworks (netstandard2.0, net6.0, net8.0, net9.0) ensuring broad compatibility across .NET applications.
 
 Key Components
 --------------
