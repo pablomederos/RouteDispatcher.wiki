@@ -53,7 +53,7 @@ Each target framework has dedicated test projects to ensure functionality across
 > For detailed information about specific components, refer to the corresponding pages in this wiki.
 
 
-Detailed information:
+Information links:
 
 * [Request-Response pattern](https://github.com/pablomederos/RouteDispatcher/wiki/Request%E2%80%90Response-Pattern)
 * [Command pattern](https://github.com/pablomederos/RouteDispatcher/wiki/Command-pattern)
