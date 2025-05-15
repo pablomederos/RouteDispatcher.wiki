@@ -3,7 +3,8 @@ Overview
 
 *   [README](https://github.com/pablomederos/RouteDispatcher/blob/4693436e/README.md)
 
-RouteDispatcher is a lightweight .NET library that implements the mediator pattern, providing a clean way to decouple request handling from request sources. This document introduces the core concepts, architecture, and capabilities of RouteDispatcher to help developers understand its purpose and functionality. For detailed information about specific components, refer to the corresponding pages in this wiki.
+RouteDispatcher is a lightweight .NET library that implements the mediator pattern, providing a clean way to decouple request handling from request sources. This document introduces the core concepts, and capabilities of RouteDispatcher to help developers understand its purpose and functionality. 
+Its simple interface design and flexible configuration options make it suitable for a wide range of applications, from small projects to enterprise systems.
 
 Purpose and Scope
 -----------------
@@ -29,9 +30,11 @@ RouteDispatcher is built around a few core interfaces that form its foundation. 
 | IDispatcher | Main entry point for client code to send requests and broadcast messages |
 | IRequest<TResponse> | Marker interface for requests that return a response |
 | IRequest | Marker interface for requests that don't return a response |
-| IMessage | Marker interface for messages to be broadcast to multiple handlers |
 | IInvocationHandler<TRequest,TResponse> | Handler for processing requests and returning responses |
+| IMessage | Marker interface for messages to be broadcast to multiple handlers |
 | IMessageHandler<TMessage> | Handler for processing broadcast messages|
+| IStreamRequest<TResponse> | Marker interface for requesting streams |
+| IStreamInvocationHandler<TRequest, Empty> | Handler for yielding stream data |
 
 Cross-Platform Support
 ----------------------
@@ -47,7 +50,12 @@ The library targets:
 
 Each target framework has dedicated test projects to ensure functionality across versions.
 
-Conclusion
-----------
+> For detailed information about specific components, refer to the corresponding pages in this wiki.
 
-RouteDispatcher provides a lightweight yet powerful implementation of the mediator pattern for .NET applications. Its simple interface design and flexible configuration options make it suitable for a wide range of applications, from small projects to enterprise systems.
+
+Detailed information:
+
+* [Request-Response pattern](https://github.com/pablomederos/RouteDispatcher/wiki/Request%E2%80%90Response-Pattern)
+* [Command pattern](https://github.com/pablomederos/RouteDispatcher/wiki/Command-pattern)
+* [Publish-subscribe pattern](https://github.com/pablomederos/RouteDispatcher/wiki/Publish%E2%80%90subscribe-pattern)
+* [Long-polling pattern](https://github.com/pablomederos/RouteDispatcher/wiki/Long-polling-pattern)
